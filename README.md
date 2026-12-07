@@ -82,6 +82,11 @@ Lighthouse:
 2) Accessibility = 92
 3) Best Practices = 100
 4) SEO = 82
+5) First Contentful Paint = 1,5 ms
+6) Largest Contentful Paint = 1,5 ms
+7) Total Blocking Time = 510 ms
+8) Cumulative Layout Shift = 0
+9) Speed Index = 1,6
 Размер бандла (Production build):
   - Итоговый размер JS: 649 KB (в несжатом виде)
   - Итоговый размер JS (Gzip): 132 KB (именно столько скачивает браузер).
